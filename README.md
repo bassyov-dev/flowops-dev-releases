@@ -1,10 +1,14 @@
-# flowops-dev-releases
+# FlowOps.dev downloads
 
-This repository holds one small file, `latest.json`, which says what the newest version of the
-FlowOps.dev desktop app is, for example `{"version":"0.8.0"}`.
+Installers for the FlowOps.dev desktop app are on the [Releases page](https://github.com/bassyov-dev/flowops-dev-releases/releases).
+If that page is empty, the first public release has not happened yet.
 
-The installed app reads it (one anonymous request, on launch and when the learner picks
-Help > Check for Updates) to find out whether a newer version exists. It contains no installers
-and no source code, and the app sends no information about the learner.
+The beginner lessons are free. Intermediate and Pro lessons need a license.
+Help: info@wits-ai.io
 
-The file is written automatically by the release workflow of the main (private) project.
+This repository holds no source code.
+
+## latest.json
+
+The installed app reads this small file to find out whether a newer version exists. The app sends no
+information about the learner. The release workflow of the main (private) project writes the file.
